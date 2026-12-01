@@ -1,0 +1,44 @@
+name: 问题报告
+description: 报告文档、示例或安装流程中的可复现问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先搜索已有 Issue，避免重复。
+        安全问题请勿在此提交，见 [SECURITY.md](https://github.com/haiying-ai/hieroglyph-character-image/blob/main/SECURITY.md)。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 问题描述
+      description: 发生了什么？预期是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 复制仓库到 ~/.workbuddy/skills/
+        2. 对 AI 说 "……"
+        3. 看到……
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: 环境信息
+      placeholder: |
+        OS: Windows 11 / macOS 15 / Ubuntu 24.04
+        使用方式: WorkBuddy / Codex / 其他 Agent
+        生图模型: 无 / 平台与型号
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 输出或截图
+      description: 请附关键输出；先删除 Cookie、令牌、个人邮箱等敏感内容
+      render: shell
+    validations:
+      required: false

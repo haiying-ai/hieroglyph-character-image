@@ -1,0 +1,43 @@
+name: 提示词效果反馈
+description: 反馈生成效果不符合预期，或提出新的风格与玩法
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里只收「效果与内容」类反馈。
+        文档错误、示例缺失或安装问题，请改用「问题报告」模板。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 反馈类型
+      options:
+        - 生成结果不像预期风格
+        - 某个短语或主题拆解失败
+        - 负向词没有生效
+        - 想新增一个汉字或短语玩法
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: 你的输入
+      description: 你输入的短语或画作要求
+      placeholder: 例如：满脸问号的啥 / 喜笑颜开的笑
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望效果与实际效果
+      description: 哪里对、哪里不对，尽量具体
+    validations:
+      required: true
+  - type: textarea
+    id: image
+    attributes:
+      label: 结果图（可选）
+      description: 可直接粘贴图片；请勿上传含个人信息的照片
+    validations:
+      required: false
