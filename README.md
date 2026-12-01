@@ -83,4 +83,4 @@ hieroglyph-character-image/
 
 ## License
 
-MIT © 2026 Sun Bing
+MIT © 2026 haiying-ai
